@@ -306,7 +306,7 @@
 												<div class="alert alert-warning w-100" role="alert">
 													<b>Required:</b>
 													<ul>
-														<li>JVM 21 or higher</li>
+														<li>JVM 25 or higher</li>
 													</ul>
 												</div>
 												<table class="download-table">
@@ -326,13 +326,6 @@
 								<div class="alert alert-info w-100">
 									<span>For macOS 10.12 or higher</span>
 								</div>
-								<div class="alert alert-danger w-100" role="alert">
-									<p><b>Warning</b>: you need to clear quarantine flag before running app. This flag prevents running non-App Store applications on latest MacOS versions.</p>
-
-									<p>After downloading & extracting Consulo please execute the following command inside Terminal app:</p>
-
-									<code>xattr -d com.apple.quarantine ./Consulo.app</code>
-								</div>
 								<div class="accordion" id="accordionMacOS">
 									<div class="accordion-item">
 										<h2 class="accordion-header">
@@ -345,14 +338,14 @@
 											<div class="accordion-body">
 												<table class="download-table">
 													<tr>
-														<td><a href="https://hub.consulo.io/api/repository/download?channel=release&platformVersion=SNAPSHOT&id=consulo.dist.macA64">macOS arm64</a></td>
-														<td><span class="badge rounded-pill text-bg-info">TAR.GZ archive</span></td>
+														<td><a href="https://hub.consulo.io/api/repository/download?channel=release&platformVersion=SNAPSHOT&id=consulo.dist.macA64.dmg">macOS arm64</a></td>
+														<td><span class="badge rounded-pill text-bg-info">DMG image</span></td>
 														<td><span class="badge rounded-pill text-bg-success">arm64</span></td>
-														<td><span class="badge rounded-pill text-bg-secondary">Apple M1 or higher</span></td>
+														<td><span class="badge rounded-pill text-bg-secondary">Apple M1 or newer</span></td>
 													</tr>
 													<tr>
-														<td><a href="https://hub.consulo.io/api/repository/download?channel=release&platformVersion=SNAPSHOT&id=consulo.dist.mac64">macOS x64</a></td>
-														<td><span class="badge rounded-pill text-bg-info">TAR.GZ archive</span></td>
+														<td><a href="https://hub.consulo.io/api/repository/download?channel=release&platformVersion=SNAPSHOT&id=consulo.dist.mac64.dmg">macOS x64</a></td>
+														<td><span class="badge rounded-pill text-bg-info">DMG image</span></td>
 														<td><span class="badge rounded-pill text-bg-success">x64</span></td>
 													</tr>
 												</table>
@@ -409,7 +402,7 @@
 												<div class="alert alert-warning w-100" role="alert">
 													<b>Required:</b>
 													<ul>
-														<li>JVM 21 or higher</li>
+														<li>JVM 25 or higher</li>
 													</ul>
 												</div>
 												<table class="download-table">
